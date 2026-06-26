@@ -1,0 +1,730 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "healing",
+      "titleUrdu": "درد و شفا",
+      "titleEnglish": "Pain & Healing",
+      "emoji": "🩹"
+    },
+    {
+      "id": "illness",
+      "titleUrdu": "بیماریوں سے حفاظت",
+      "titleEnglish": "Protection from Illness",
+      "emoji": "🛡️"
+    },
+    {
+      "id": "ease",
+      "titleUrdu": "آسانی و اصلاح",
+      "titleEnglish": "Ease & Affairs",
+      "emoji": "🌤️"
+    },
+    {
+      "id": "ruqyah",
+      "titleUrdu": "رقیہ شرعیہ",
+      "titleEnglish": "Ruqyah",
+      "emoji": "📖"
+    },
+    {
+      "id": "forgiveness",
+      "titleUrdu": "مغفرت و استغفار",
+      "titleEnglish": "Forgiveness",
+      "emoji": "🌙"
+    },
+    {
+      "id": "sustenance",
+      "titleUrdu": "رزق و برکت",
+      "titleEnglish": "Sustenance",
+      "emoji": "🤲"
+    },
+    {
+      "id": "guidance",
+      "titleUrdu": "ہدایت و تقویٰ",
+      "titleEnglish": "Guidance & Piety",
+      "emoji": "🕊️"
+    },
+    {
+      "id": "wellbeing",
+      "titleUrdu": "صحت و عافیت",
+      "titleEnglish": "Health & Wellbeing",
+      "emoji": "💚"
+    },
+    {
+      "id": "distress",
+      "titleUrdu": "پریشانی و غم",
+      "titleEnglish": "Worry & Grief",
+      "emoji": "🌸"
+    },
+    {
+      "id": "trust",
+      "titleUrdu": "توکل",
+      "titleEnglish": "Trust in Allah",
+      "emoji": "🌟"
+    },
+    {
+      "id": "family",
+      "titleUrdu": "گھرانہ و اولاد",
+      "titleEnglish": "Family & Children",
+      "emoji": "👨‍👩‍👧‍👦"
+    },
+    {
+      "id": "knowledge",
+      "titleUrdu": "علم",
+      "titleEnglish": "Knowledge",
+      "emoji": "📚"
+    },
+    {
+      "id": "bothworlds",
+      "titleUrdu": "دنیا و آخرت",
+      "titleEnglish": "Both Worlds",
+      "emoji": "🌍"
+    },
+    {
+      "id": "prophets",
+      "titleUrdu": "انبیاء کی دعائیں",
+      "titleEnglish": "Prophets' Duas",
+      "emoji": "🕌"
+    },
+    {
+      "id": "istikhara",
+      "titleUrdu": "استخارہ",
+      "titleEnglish": "Istikhara",
+      "emoji": "⭐"
+    },
+    {
+      "id": "praise",
+      "titleUrdu": "حمد و تسبیح",
+      "titleEnglish": "Praise & Glorification",
+      "emoji": "✨"
+    }
+  ],
+  "duas": [
+    {
+      "id": "heal_pain",
+      "categoryId": "healing",
+      "titleUrdu": "درد یا تکلیف کی جگہ پر پڑھنے کی دعا",
+      "titleEnglish": "Dua for pain or affliction",
+      "arabic": "بِسْمِ اللَّهِ ﴿٣ مرتبہ﴾\nأَعُوذُ بِعِزَّةِ اللَّهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ وَأُحَاذِرُ",
+      "transliteration": null,
+      "translationUrdu": "میں اللہ کی عزت اور قدرت کی پناہ مانگتا ہوں اس چیز کے شر سے جو میں محسوس کر رہا ہوں اور جس سے ڈرتا ہوں۔",
+      "repeatCount": 7,
+      "note": "پہلے تین بار \"بسم اللہ\" پڑھیں، پھر تکلیف کی جگہ پر ہاتھ رکھ کر یہ دعا سات مرتبہ پڑھیں۔"
+    },
+    {
+      "id": "heal_shifa",
+      "categoryId": "healing",
+      "titleUrdu": "شفا کی دعا",
+      "titleEnglish": "Dua for healing",
+      "arabic": "أَسْأَلُ اللَّهَ الْعَظِيمَ رَبَّ الْعَرْشِ الْعَظِيمِ أَنْ يَشْفِيَنِي",
+      "transliteration": null,
+      "translationUrdu": "میں اللہ عظیم سے، جو عرش عظیم کا رب ہے، دعا کرتا ہوں کہ وہ مجھے شفا عطا فرمائے۔",
+      "repeatCount": 7,
+      "note": "اپنے لیے: أَنْ يَشْفِيَنِي (مجھے شفا دے)۔ کسی مرد کے لیے: أَنْ يَشْفِيَكَ (تمہیں شفا دے)۔ کسی خاتون کے لیے: أَنْ يَشْفِيَكِ (آپ کو شفا دے)۔"
+    },
+    {
+      "id": "heal_patient",
+      "categoryId": "healing",
+      "titleUrdu": "مریض کے لیے دعا",
+      "titleEnglish": "Dua for the sick",
+      "arabic": "اللَّهُمَّ رَبَّ النَّاسِ أَذْهِبِ الْبَأْسَ، وَاشْفِ أَنْتَ الشَّافِي، لَا شِفَاءَ إِلَّا شِفَاؤُكَ، شِفَاءً لَا يُغَادِرُ سَقَمًا",
+      "transliteration": null,
+      "translationUrdu": "اے اللہ! لوگوں کے رب، بیماری دور فرما، شفا عطا فرما، تو ہی شفا دینے والا ہے۔ تیری شفا کے سوا کوئی شفا نہیں، ایسی کامل شفا عطا فرما جو کوئی بیماری باقی نہ چھوڑے۔",
+      "repeatCount": 3,
+      "note": null
+    },
+    {
+      "id": "heal_kalimat",
+      "categoryId": "healing",
+      "titleUrdu": "ہر قسم کے شر سے حفاظت کی دعا",
+      "titleEnglish": "Protection from all evil",
+      "arabic": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
+      "transliteration": null,
+      "translationUrdu": "میں اللہ کے کامل کلمات کی پناہ مانگتا ہوں اس کی پیدا کی ہوئی ہر چیز کے شر سے۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "ill_diseases",
+      "categoryId": "illness",
+      "titleUrdu": "بیماریوں سے حفاظت کی دعا",
+      "titleEnglish": "Protection from diseases",
+      "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْبَرَصِ، وَالْجُنُونِ، وَالْجُذَامِ، وَمِنْ سَيِّئِ الْأَسْقَامِ",
+      "transliteration": null,
+      "translationUrdu": "اے اللہ! میں تیری پناہ مانگتا ہوں برص، جنون، جذام اور تمام بری بیماریوں سے۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "ill_body",
+      "categoryId": "illness",
+      "titleUrdu": "جسم، سماعت اور بینائی کی حفاظت کی دعا",
+      "titleEnglish": "Wellbeing of body, hearing & sight",
+      "arabic": "اللَّهُمَّ عَافِنِي فِي بَدَنِي، اللَّهُمَّ عَافِنِي فِي سَمْعِي، اللَّهُمَّ عَافِنِي فِي بَصَرِي، لَا إِلٰهَ إِلَّا أَنْتَ",
+      "transliteration": null,
+      "translationUrdu": "اے اللہ! میرے جسم کو عافیت عطا فرما۔ اے اللہ! میری سماعت کو عافیت عطا فرما۔ اے اللہ! میری بینائی کو عافیت عطا فرما۔ تیرے سوا کوئی معبود نہیں۔",
+      "repeatCount": 3,
+      "note": "صبح و شام تین تین مرتبہ پڑھیں۔"
+    },
+    {
+      "id": "ease_difficult",
+      "categoryId": "ease",
+      "titleUrdu": "مشکل کام آسان ہونے کی دعا",
+      "titleEnglish": "Dua for ease in difficulty",
+      "arabic": "اللَّهُمَّ لَا سَهْلَ إِلَّا مَا جَعَلْتَهُ سَهْلًا، وَأَنْتَ تَجْعَلُ الْحَزْنَ إِذَا شِئْتَ سَهْلًا",
+      "transliteration": "Allāhumma lā sahla illā mā jaʿaltahu sahlā, wa anta tajʿalul-ḥazna idhā shi'ta sahlā.",
+      "translationUrdu": "اے اللہ! کوئی چیز آسان نہیں مگر وہ جسے تو آسان کر دے، اور تو چاہے تو مشکل کو بھی آسان بنا دیتا ہے۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "ease_affairs",
+      "categoryId": "ease",
+      "titleUrdu": "ہر معاملے کی اصلاح کی دعا",
+      "titleEnglish": "Setting all affairs right",
+      "arabic": "اللَّهُمَّ أَصْلِحْ لِي شَأْنِي كُلَّهُ، وَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ",
+      "transliteration": "Allāhumma aṣliḥ lī sha'nī kullahu wa lā takilnī ilā nafsī ṭarfata ʿayn.",
+      "translationUrdu": "اے اللہ! میرے تمام معاملات درست فرما اور مجھے ایک پلک جھپکنے کے برابر بھی میرے نفس کے حوالے نہ کر۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "ruqyah_fatiha",
+      "categoryId": "ruqyah",
+      "titleUrdu": "سورۃ الفاتحہ",
+      "titleEnglish": "Surah Al-Fatiha",
+      "arabic": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ\nالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ ۝ الرَّحْمَٰنِ الرَّحِيمِ ۝ مَالِكِ يَوْمِ الدِّينِ ۝ إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ ۝ اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ ۝ صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ ۝",
+      "transliteration": null,
+      "translationUrdu": "شروع اللہ کے نام سے جو بے حد مہربان، نہایت رحم والا ہے۔ تمام تعریفیں اللہ ہی کے لیے ہیں جو تمام جہانوں کا رب ہے، بے حد مہربان، نہایت رحم والا، روزِ جزا کا مالک ہے۔ ہم صرف تیری ہی عبادت کرتے ہیں اور صرف تجھ ہی سے مدد مانگتے ہیں۔ ہمیں سیدھا راستہ دکھا، ان لوگوں کا راستہ جن پر تو نے انعام فرمایا، نہ ان لوگوں کا جن پر غضب ہوا اور نہ گمراہوں کا۔ آمین۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "ruqyah_baqarah_end",
+      "categoryId": "ruqyah",
+      "titleUrdu": "سورۃ البقرہ کی آخری دو آیات (285–286)",
+      "titleEnglish": "Last two ayahs of Al-Baqarah",
+      "arabic": "آمَنَ الرَّسُولُ بِمَا أُنزِلَ إِلَيْهِ مِن رَّبِّهِ وَالْمُؤْمِنُونَ ۚ كُلٌّ آمَنَ بِاللَّهِ وَمَلَائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ لَا نُفَرِّقُ بَيْنَ أَحَدٍ مِّن رُّسُلِهِ ۚ وَقَالُوا سَمِعْنَا وَأَطَعْنَا ۖ غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ الْمَصِيرُ ۝٢٨٥\nلَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا ۚ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا اكْتَسَبَتْ ۗ رَبَّنَا لَا تُؤَاخِذْنَا إِن نَّسِينَا أَوْ أَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَا إِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذِينَ مِن قَبْلِنَا ۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِ ۖ وَاعْفُ عَنَّا وَاغْفِرْ لَنَا وَارْحَمْنَا ۚ أَنتَ مَوْلَانَا فَانصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ ۝٢٨٦",
+      "transliteration": null,
+      "translationUrdu": "رسول ایمان لائے اس (وحی) پر جو ان کے رب کی طرف سے ان پر نازل کی گئی، اور تمام مومن بھی۔ سب ایمان لائے اللہ پر، اس کے فرشتوں پر، اس کی کتابوں پر اور اس کے رسولوں پر۔ (وہ کہتے ہیں:) ہم اس کے رسولوں میں کسی کے درمیان فرق نہیں کرتے۔ اور انہوں نے کہا: ہم نے سنا اور اطاعت کی۔ اے ہمارے رب! ہم تیری بخشش چاہتے ہیں، اور تیری ہی طرف لوٹ کر جانا ہے۔\nاللہ کسی جان پر اس کی طاقت سے زیادہ بوجھ نہیں ڈالتا۔ ہر شخص کو وہی ملے گا جو اس نے نیکی کمائی، اور اسی پر اس کے برے اعمال کا بوجھ ہوگا جو اس نے کیے۔ اے ہمارے رب! اگر ہم بھول جائیں یا غلطی کر بیٹھیں تو ہماری گرفت نہ فرما۔ اے ہمارے رب! ہم پر ایسا بھاری بوجھ نہ ڈال جیسا تو نے ہم سے پہلے لوگوں پر ڈالا تھا۔ اے ہمارے رب! ہم پر وہ بوجھ نہ ڈال جس کی ہمیں طاقت نہیں۔ ہمیں معاف فرما، ہمیں بخش دے، اور ہم پر رحم فرما۔ تو ہی ہمارا کارساز ہے، پس کافر قوم کے مقابلے میں ہماری مدد فرما۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "ruqyah_ayatulkursi",
+      "categoryId": "ruqyah",
+      "titleUrdu": "آیت الکرسی",
+      "titleEnglish": "Ayat al-Kursi",
+      "arabic": "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَنْ ذَا الَّذِي يَشْفَعُ عِنْدَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ",
+      "transliteration": null,
+      "translationUrdu": "اللہ وہ ہے جس کے سوا کوئی معبود نہیں، وہ ہمیشہ زندہ رہنے والا، سب کو سنبھالنے والا ہے۔ اسے نہ اونگھ آتی ہے اور نہ نیند۔ آسمانوں اور زمین میں جو کچھ ہے سب اسی کا ہے۔ کون ہے جو اس کی اجازت کے بغیر اس کے حضور سفارش کر سکے؟ وہ جانتا ہے جو ان کے سامنے ہے اور جو ان کے پیچھے ہے، اور وہ اس کے علم میں سے کسی چیز کا احاطہ نہیں کر سکتے مگر جتنا وہ چاہے۔ اس کی کرسی آسمانوں اور زمین پر محیط ہے، اور ان دونوں کی حفاظت اسے نہیں تھکاتی، اور وہی سب سے بلند، سب سے عظمت والا ہے۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "ruqyah_kafirun",
+      "categoryId": "ruqyah",
+      "titleUrdu": "سورۃ الکافرون",
+      "titleEnglish": "Surah Al-Kafirun",
+      "arabic": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ\nقُلْ يَا أَيُّهَا الْكَافِرُونَ ۝ لَا أَعْبُدُ مَا تَعْبُدُونَ ۝ وَلَا أَنْتُمْ عَابِدُونَ مَا أَعْبُدُ ۝ وَلَا أَنَا عَابِدٌ مَا عَبَدْتُمْ ۝ وَلَا أَنْتُمْ عَابِدُونَ مَا أَعْبُدُ ۝ لَكُمْ دِينُكُمْ وَلِيَ دِينِ ۝",
+      "transliteration": null,
+      "translationUrdu": "آپ کہہ دیجیے: اے کافرو! میں ان کی عبادت نہیں کرتا جن کی تم عبادت کرتے ہو، اور نہ تم اس کی عبادت کرنے والے ہو جس کی میں عبادت کرتا ہوں۔ نہ میں ان کی عبادت کرنے والا ہوں جن کی تم عبادت کرتے رہے ہو، اور نہ تم اس کی عبادت کرنے والے ہو جس کی میں عبادت کرتا ہوں۔ تمہارے لیے تمہارا دین، اور میرے لیے میرا دین۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "ruqyah_ikhlas",
+      "categoryId": "ruqyah",
+      "titleUrdu": "سورۃ الإخلاص",
+      "titleEnglish": "Surah Al-Ikhlas",
+      "arabic": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ\nقُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ ۝ لَمْ يَلِدْ وَلَمْ يُولَدْ ۝ وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ ۝",
+      "transliteration": null,
+      "translationUrdu": "آپ کہہ دیجیے: وہ اللہ ایک ہے۔ اللہ سب سے بے نیاز ہے۔ نہ اس کی کوئی اولاد ہے اور نہ وہ کسی کی اولاد ہے، اور نہ کوئی اس کا ہم سر ہے۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "ruqyah_falaq",
+      "categoryId": "ruqyah",
+      "titleUrdu": "سورۃ الفلق",
+      "titleEnglish": "Surah Al-Falaq",
+      "arabic": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ\nقُلْ أَعُوذُ بِرَبِّ الْفَلَقِ ۝ مِنْ شَرِّ مَا خَلَقَ ۝ وَمِنْ شَرِّ غَاسِقٍ إِذَا وَقَبَ ۝ وَمِنْ شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ ۝ وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ ۝",
+      "transliteration": null,
+      "translationUrdu": "آپ کہہ دیجیے: میں صبح کے رب کی پناہ مانگتا ہوں، اس کی پیدا کی ہوئی ہر چیز کے شر سے، اور اندھیری رات کے شر سے جب وہ چھا جائے، اور گرہوں میں پھونکنے والیوں کے شر سے، اور حسد کرنے والے کے شر سے جب وہ حسد کرے۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "ruqyah_nas",
+      "categoryId": "ruqyah",
+      "titleUrdu": "سورۃ الناس",
+      "titleEnglish": "Surah An-Nas",
+      "arabic": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ\nقُلْ أَعُوذُ بِرَبِّ النَّاسِ ۝ مَلِكِ النَّاسِ ۝ إِلَٰهِ النَّاسِ ۝ مِنْ شَرِّ الْوَسْوَاسِ الْخَنَّاسِ ۝ الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ ۝ مِنَ الْجِنَّةِ وَالنَّاسِ ۝",
+      "transliteration": null,
+      "translationUrdu": "آپ کہہ دیجیے: میں لوگوں کے رب، لوگوں کے بادشاہ، لوگوں کے معبود کی پناہ مانگتا ہوں، وسوسہ ڈالنے والے، پیچھے ہٹ جانے والے کے شر سے، جو لوگوں کے دلوں میں وسوسے ڈالتا ہے، خواہ وہ جنوں میں سے ہو یا انسانوں میں سے۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "forg_laylatqadr",
+      "categoryId": "forgiveness",
+      "titleUrdu": "مغفرت کی بہترین دعا (لیلۃ القدر کی دعا)",
+      "titleEnglish": "The best dua for forgiveness (Laylat al-Qadr)",
+      "arabic": "اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي",
+      "transliteration": null,
+      "translationUrdu": "اے اللہ! بے شک تو بہت معاف کرنے والا ہے، معاف کرنے کو پسند کرتا ہے، پس مجھے بھی معاف فرما۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "forg_istighfar",
+      "categoryId": "forgiveness",
+      "titleUrdu": "استغفار کی دعا",
+      "titleEnglish": "Dua of seeking forgiveness",
+      "arabic": "أَسْتَغْفِرُ اللَّهَ الَّذِي لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ وَأَتُوبُ إِلَيْهِ",
+      "transliteration": null,
+      "translationUrdu": "میں اللہ سے بخشش مانگتا ہوں، جس کے سوا کوئی معبود نہیں، وہ ہمیشہ زندہ رہنے والا اور سب کو قائم رکھنے والا ہے، اور میں اسی کی طرف توبہ کرتا ہوں۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "forg_sayyid",
+      "categoryId": "forgiveness",
+      "titleUrdu": "سید الاستغفار",
+      "titleEnglish": "Sayyid al-Istighfar (master of forgiveness)",
+      "arabic": "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلٰهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَىٰ عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ بِذَنْبِي، فَاغْفِرْ لِي، فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
+      "transliteration": null,
+      "translationUrdu": "اے اللہ! تو ہی میرا رب ہے، تیرے سوا کوئی معبود نہیں۔ تو نے مجھے پیدا کیا اور میں تیرا بندہ ہوں۔ میں اپنی استطاعت کے مطابق تیرے عہد اور وعدے پر قائم ہوں۔ میں اپنے کیے ہوئے اعمال کے شر سے تیری پناہ مانگتا ہوں۔ میں اپنے اوپر تیری نعمتوں کا اقرار کرتا ہوں اور اپنے گناہوں کا بھی اعتراف کرتا ہوں، پس مجھے بخش دے، کیونکہ تیرے سوا کوئی گناہوں کو بخشنے والا نہیں۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "forg_adam",
+      "categoryId": "forgiveness",
+      "titleUrdu": "حضرت آدمؑ کی توبہ کی دعا",
+      "titleEnglish": "Repentance of Prophet Adam (AS)",
+      "arabic": "رَبَّنَا ظَلَمْنَا أَنْفُسَنَا وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الْخَاسِرِينَ",
+      "transliteration": null,
+      "translationUrdu": "اے ہمارے رب! ہم نے اپنی جانوں پر ظلم کیا، اور اگر تو ہمیں معاف نہ کرے اور ہم پر رحم نہ فرمائے تو ہم ضرور خسارہ پانے والوں میں سے ہو جائیں گے۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "forg_nuh",
+      "categoryId": "forgiveness",
+      "titleUrdu": "حضرت نوحؑ کی دعا",
+      "titleEnglish": "Dua of Prophet Nuh (AS)",
+      "arabic": "رَبِّ اغْفِرْ لِي وَلِوَالِدَيَّ وَلِمَنْ دَخَلَ بَيْتِيَ مُؤْمِنًا وَلِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ",
+      "transliteration": null,
+      "translationUrdu": "اے میرے رب! مجھے بخش دے، میرے والدین کو بخش دے، اور ہر اس شخص کو بخش دے جو ایمان کے ساتھ میرے گھر میں داخل ہوا، نیز تمام مومن مردوں اور مومن عورتوں کو بھی بخش دے۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "rizq_musa",
+      "categoryId": "sustenance",
+      "titleUrdu": "رزق کی دعا (حضرت موسیٰ علیہ السلام)",
+      "titleEnglish": "Dua for provision (Prophet Musa AS)",
+      "arabic": "رَبِّ إِنِّي لِمَا أَنزَلْتَ إِلَيَّ مِنْ خَيْرٍ فَقِيرٌ",
+      "transliteration": null,
+      "translationUrdu": "اے میرے رب! تو جو بھی بھلائی میری طرف نازل فرمائے، میں اس کا محتاج ہوں۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "rizq_halal",
+      "categoryId": "sustenance",
+      "titleUrdu": "حلال رزق اور بے نیازی کی دعا",
+      "titleEnglish": "Dua for halal provision & contentment",
+      "arabic": "اللَّهُمَّ اكْفِنِي بِحَلَالِكَ عَنْ حَرَامِكَ، وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ",
+      "transliteration": "Allāhumma ikfinī biḥalālika ʿan ḥarāmika, wa aghninī bifaḍlika ʿamman siwāk.",
+      "translationUrdu": "اے اللہ! اپنے حلال کے ذریعے مجھے اپنے حرام سے بچا، اور اپنے فضل سے مجھے اپنے سوا سب سے بے نیاز کر دے۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "guid_huda",
+      "categoryId": "guidance",
+      "titleUrdu": "ہدایت، تقویٰ، پاکدامنی اور بے نیازی کی دعا",
+      "titleEnglish": "Guidance, piety, chastity & contentment",
+      "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى، وَالتُّقَى، وَالْعَفَافَ، وَالْغِنَى",
+      "transliteration": null,
+      "translationUrdu": "اے اللہ! میں تجھ سے ہدایت، تقویٰ، پاکدامنی اور دل کی بے نیازی مانگتا ہوں۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "guid_ihdini",
+      "categoryId": "guidance",
+      "titleUrdu": "ہدایت اور درستگی کی دعا",
+      "titleEnglish": "Dua for guidance & steadfastness",
+      "arabic": "اللَّهُمَّ اهْدِنِي وَسَدِّدْنِي",
+      "transliteration": null,
+      "translationUrdu": "اے اللہ! مجھے ہدایت عطا فرما اور مجھے سیدھا اور درست راستہ دکھا۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "guid_nafs",
+      "categoryId": "guidance",
+      "titleUrdu": "نفس کی اصلاح کی دعا",
+      "titleEnglish": "Dua for purification of the soul",
+      "arabic": "اللَّهُمَّ آتِ نَفْسِي تَقْوَاهَا، وَزَكِّهَا، أَنْتَ خَيْرُ مَنْ زَكَّاهَا، أَنْتَ وَلِيُّهَا وَمَوْلَاهَا",
+      "transliteration": null,
+      "translationUrdu": "اے اللہ! میرے نفس کو تقویٰ عطا فرما، اسے پاک کر، تو ہی اسے سب سے بہتر پاک کرنے والا ہے۔ تو ہی اس کا کارساز اور مالک ہے۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "guid_aslih",
+      "categoryId": "guidance",
+      "titleUrdu": "دین، دنیا اور آخرت کی اصلاح کی دعا",
+      "titleEnglish": "Reform of religion, world & hereafter",
+      "arabic": "اللَّهُمَّ أَصْلِحْ لِي دِينِي الَّذِي هُوَ عِصْمَةُ أَمْرِي، وَأَصْلِحْ لِي دُنْيَايَ الَّتِي فِيهَا مَعَاشِي، وَأَصْلِحْ لِي آخِرَتِي الَّتِي فِيهَا مَعَادِي، وَاجْعَلِ الْحَيَاةَ زِيَادَةً لِي فِي كُلِّ خَيْرٍ، وَاجْعَلِ الْمَوْتَ رَاحَةً لِي مِنْ كُلِّ شَرٍّ",
+      "transliteration": null,
+      "translationUrdu": "اے اللہ! میرے دین کی اصلاح فرما جو میرے تمام معاملات کی حفاظت ہے، میری دنیا کی اصلاح فرما جس میں میری زندگی ہے، میری آخرت کی اصلاح فرما جہاں مجھے لوٹ کر جانا ہے، میری زندگی کو ہر خیر میں اضافے کا ذریعہ بنا، اور موت کو میرے لیے ہر شر سے راحت بنا دے۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "guid_tuzigh",
+      "categoryId": "guidance",
+      "titleUrdu": "دلوں کو ثابت قدم رکھنے کی قرآنی دعا",
+      "titleEnglish": "Dua for steadfast hearts",
+      "arabic": "رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةً ۚ إِنَّكَ أَنْتَ الْوَهَّابُ",
+      "transliteration": null,
+      "translationUrdu": "اے ہمارے رب! ہمیں ہدایت دینے کے بعد ہمارے دلوں کو ٹیڑھا نہ ہونے دے، اور ہمیں اپنے پاس سے رحمت عطا فرما، بے شک تو ہی بہت عطا فرمانے والا ہے۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "well_jahd",
+      "categoryId": "wellbeing",
+      "titleUrdu": "سخت آزمائش اور دشمنوں کی خوشی سے حفاظت کی دعا",
+      "titleEnglish": "Protection from hardship & gloating of enemies",
+      "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ جَهْدِ الْبَلَاءِ، وَدَرَكِ الشَّقَاءِ، وَسُوءِ الْقَضَاءِ، وَشَمَاتَةِ الْأَعْدَاءِ",
+      "transliteration": null,
+      "translationUrdu": "اے اللہ! میں تیری پناہ مانگتا ہوں سخت آزمائش سے، بدبختی اور ہلاکت کو پہنچنے سے، بری تقدیر سے، اور دشمنوں کے میری مصیبت پر خوش ہونے سے۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "well_zawal",
+      "categoryId": "wellbeing",
+      "titleUrdu": "نعمتوں کے زائل ہونے اور اچانک عذاب سے حفاظت کی دعا",
+      "titleEnglish": "Protection from loss of blessings & sudden punishment",
+      "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ زَوَالِ نِعْمَتِكَ، وَتَحَوُّلِ عَافِيَتِكَ، وَفُجَاءَةِ نِقْمَتِكَ، وَجَمِيعِ سَخَطِكَ",
+      "transliteration": null,
+      "translationUrdu": "اے اللہ! میں تیری پناہ مانگتا ہوں تیری نعمت کے ختم ہو جانے سے، تیری عطا کردہ عافیت کے بدل جانے سے، تیرے اچانک عذاب سے، اور تیرے ہر قسم کے غضب سے۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "well_afiyah",
+      "categoryId": "wellbeing",
+      "titleUrdu": "دنیا و آخرت میں عافیت کی دعا",
+      "titleEnglish": "Wellbeing in this world & the hereafter",
+      "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ",
+      "transliteration": "Allāhumma innī as'alukal-'āfiyata fid-dunyā wal-ākhirah.",
+      "translationUrdu": "اے اللہ! میں تجھ سے دنیا اور آخرت میں عافیت اور سلامتی کا سوال کرتا ہوں۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "well_jami",
+      "categoryId": "wellbeing",
+      "titleUrdu": "مغفرت، رحمت، ہدایت اور عافیت کی جامع دعا",
+      "titleEnglish": "Comprehensive dua for mercy & wellbeing",
+      "arabic": "اللَّهُمَّ اغْفِرْ لِي، وَارْحَمْنِي، وَاهْدِنِي، وَعَافِنِي، وَاجْبُرْنِي، وَارْزُقْنِي، وَارْفَعْنِي",
+      "transliteration": null,
+      "translationUrdu": "اے اللہ! مجھے بخش دے، مجھ پر رحم فرما، مجھے ہدایت عطا فرما، مجھے عافیت (صحت و سلامتی) عطا فرما، میری کمیوں اور ٹوٹے ہوئے حالات کو درست فرما، مجھے رزق عطا فرما، اور میرا درجہ بلند فرما۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "dist_hamm",
+      "categoryId": "distress",
+      "titleUrdu": "غم اور پریشانی سے حفاظت کی دعا",
+      "titleEnglish": "Protection from worry & grief",
+      "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْبُخْلِ وَالْجُبْنِ، وَضَلَعِ الدَّيْنِ، وَغَلَبَةِ الرِّجَالِ",
+      "transliteration": null,
+      "translationUrdu": "اے اللہ! میں تیری پناہ مانگتا ہوں غم اور پریشانی سے، عاجزی اور سستی سے، بخل اور بزدلی سے، قرض کے بوجھ سے، اور لوگوں کے غلبے سے۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "dist_abduka",
+      "categoryId": "distress",
+      "titleUrdu": "غم، پریشانی اور بے چینی دور ہونے کی دعا",
+      "titleEnglish": "Dua to relieve grief & anxiety",
+      "arabic": "اللَّهُمَّ إِنِّي عَبْدُكَ، ابْنُ عَبْدِكَ، ابْنُ أَمَتِكَ، نَاصِيَتِي بِيَدِكَ، مَاضٍ فِيَّ حُكْمُكَ، عَدْلٌ فِيَّ قَضَاؤُكَ، أَسْأَلُكَ بِكُلِّ اسْمٍ هُوَ لَكَ، سَمَّيْتَ بِهِ نَفْسَكَ، أَوْ أَنْزَلْتَهُ فِي كِتَابِكَ، أَوْ عَلَّمْتَهُ أَحَدًا مِنْ خَلْقِكَ، أَوِ اسْتَأْثَرْتَ بِهِ فِي عِلْمِ الْغَيْبِ عِنْدَكَ، أَنْ تَجْعَلَ الْقُرْآنَ رَبِيعَ قَلْبِي، وَنُورَ صَدْرِي، وَجَلَاءَ حُزْنِي، وَذَهَابَ هَمِّي",
+      "transliteration": null,
+      "translationUrdu": "اے اللہ! میں تیرا بندہ ہوں، تیرے بندے کا بیٹا ہوں، تیری بندی کا بیٹا ہوں۔ میری پیشانی تیرے ہاتھ میں ہے، مجھ پر تیرا حکم نافذ ہے، اور میرے بارے میں تیرا فیصلہ سراسر انصاف ہے۔ میں تجھ سے تیرے ہر اس نام کے واسطے سے سوال کرتا ہوں جو تیرا ہے، جس سے تو نے اپنے آپ کو موسوم کیا، یا اسے اپنی کتاب میں نازل فرمایا، یا اپنی مخلوق میں سے کسی کو سکھایا، یا اسے اپنے پاس علمِ غیب میں محفوظ رکھا، کہ تو قرآن کو میرے دل کی بہار، میرے سینے کا نور، میرے غم کا علاج اور میری پریشانی کو دور کرنے والا بنا دے۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "dist_sabr",
+      "categoryId": "distress",
+      "titleUrdu": "صبر اور ثابت قدمی کی دعا",
+      "titleEnglish": "Dua for patience & steadfastness",
+      "arabic": "رَبَّنَا أَفْرِغْ عَلَيْنَا صَبْرًا وَتَوَفَّنَا مُسْلِمِينَ",
+      "transliteration": null,
+      "translationUrdu": "اے ہمارے رب! ہم پر صبر نازل فرما اور ہمیں مسلمان ہونے کی حالت میں وفات دے۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "trust_hasbi",
+      "categoryId": "trust",
+      "titleUrdu": "اللہ پر مکمل بھروسے کی دعا",
+      "titleEnglish": "Dua of complete reliance on Allah",
+      "arabic": "حَسْبِيَ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ",
+      "transliteration": null,
+      "translationUrdu": "اللہ میرے لیے کافی ہے، اس کے سوا کوئی معبود نہیں، اسی پر میں نے بھروسہ کیا ہے، اور وہی عرشِ عظیم کا رب ہے۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "fam_qurrah",
+      "categoryId": "family",
+      "titleUrdu": "نیک بیوی، اولاد اور گھر کی خوشی کی دعا",
+      "titleEnglish": "Dua for a righteous family",
+      "arabic": "رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا",
+      "transliteration": null,
+      "translationUrdu": "اے ہمارے رب! ہمیں ہماری بیویوں اور اولاد کی طرف سے آنکھوں کی ٹھنڈک عطا فرما، اور ہمیں متقی لوگوں کا پیشوا بنا دے۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "fam_salah",
+      "categoryId": "family",
+      "titleUrdu": "نماز قائم رکھنے کی دعا",
+      "titleEnglish": "Dua to be steadfast in prayer",
+      "arabic": "رَبِّ اجْعَلْنِي مُقِيمَ الصَّلَاةِ وَمِنْ ذُرِّيَّتِي ۚ رَبَّنَا وَتَقَبَّلْ دُعَاءِ",
+      "transliteration": null,
+      "translationUrdu": "اے میرے رب! مجھے اور میری اولاد کو نماز قائم کرنے والا بنا، اور اے ہمارے رب! میری دعا قبول فرما۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "fam_allif",
+      "categoryId": "family",
+      "titleUrdu": "دلوں میں محبت اور صلح کی دعا",
+      "titleEnglish": "Dua for love & reconciliation",
+      "arabic": "اللَّهُمَّ أَلِّفْ بَيْنَ قُلُوبِنَا، وَأَصْلِحْ ذَاتَ بَيْنِنَا، وَاهْدِنَا سُبُلَ السَّلَامِ",
+      "transliteration": null,
+      "translationUrdu": "اے اللہ! ہمارے دلوں میں محبت پیدا فرما، ہمارے باہمی تعلقات درست فرما، اور ہمیں سلامتی کے راستوں کی ہدایت عطا فرما۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "fam_tayyibah",
+      "categoryId": "family",
+      "titleUrdu": "نیک اولاد کی دعا",
+      "titleEnglish": "Dua for righteous offspring",
+      "arabic": "رَبِّ هَبْ لِي مِنْ لَدُنْكَ ذُرِّيَّةً طَيِّبَةً ۖ إِنَّكَ سَمِيعُ الدُّعَاءِ",
+      "transliteration": null,
+      "translationUrdu": "اے میرے رب! مجھے اپنی طرف سے پاکیزہ اور نیک اولاد عطا فرما، بے شک تو دعا سننے والا ہے۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "fam_fardan",
+      "categoryId": "family",
+      "titleUrdu": "اولاد کی دعا",
+      "titleEnglish": "Dua for offspring",
+      "arabic": "رَبِّ لَا تَذَرْنِي فَرْدًا وَأَنْتَ خَيْرُ الْوَارِثِينَ",
+      "transliteration": null,
+      "translationUrdu": "اے میرے رب! مجھے اکیلا نہ چھوڑ، اور تو ہی سب سے بہتر وارث ہے۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "fam_salihin",
+      "categoryId": "family",
+      "titleUrdu": "صالح اولاد کی دعا",
+      "titleEnglish": "Dua for pious children",
+      "arabic": "رَبِّ هَبْ لِي مِنَ الصَّالِحِينَ",
+      "transliteration": null,
+      "translationUrdu": "اے میرے رب! مجھے نیک اولاد عطا فرما۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "know_increase",
+      "categoryId": "knowledge",
+      "titleUrdu": "علم میں اضافہ کی دعا",
+      "titleEnglish": "Dua for increase in knowledge",
+      "arabic": "اللَّهُمَّ انْفَعْنِي بِمَا عَلَّمْتَنِي، وَعَلِّمْنِي مَا يَنْفَعُنِي، وَزِدْنِي عِلْمًا",
+      "transliteration": null,
+      "translationUrdu": "اے اللہ! مجھے اس علم سے فائدہ دے جو تو نے مجھے سکھایا، مجھے وہ علم سکھا جو میرے لیے فائدہ مند ہو، اور میرے علم میں اضافہ فرما۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "know_nafi",
+      "categoryId": "knowledge",
+      "titleUrdu": "نفع بخش علم، پاکیزہ رزق اور قبول عمل کی دعا",
+      "titleEnglish": "Beneficial knowledge, good provision & accepted deeds",
+      "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا، وَرِزْقًا طَيِّبًا، وَعَمَلًا مُتَقَبَّلًا",
+      "transliteration": null,
+      "translationUrdu": "اے اللہ! میں تجھ سے نفع بخش علم، پاکیزہ (حلال) رزق اور قبول ہونے والے عمل کا سوال کرتا ہوں۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "both_hasanah",
+      "categoryId": "bothworlds",
+      "titleUrdu": "دنیا و آخرت کی بھلائی کی دعا",
+      "titleEnglish": "Good in this world & the hereafter",
+      "arabic": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ",
+      "transliteration": null,
+      "translationUrdu": "اے ہمارے رب! ہمیں دنیا میں بھلائی عطا فرما، آخرت میں بھی بھلائی عطا فرما، اور ہمیں آگ کے عذاب سے بچا۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "prop_yunus",
+      "categoryId": "prophets",
+      "titleUrdu": "حضرت یونسؑ کی دعا",
+      "titleEnglish": "Dua of Prophet Yunus (AS)",
+      "arabic": "لَا إِلَٰهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ",
+      "transliteration": "Lā ilāha illā anta subḥānaka innī kuntu minaẓ-ẓālimīn.",
+      "translationUrdu": "تیرے سوا کوئی معبود نہیں، تو ہر عیب سے پاک ہے، بے شک میں ہی ظلم کرنے والوں میں سے تھا۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "prop_nuh_nusrah",
+      "categoryId": "prophets",
+      "titleUrdu": "حضرت نوحؑ کی دعا (نصرت)",
+      "titleEnglish": "Dua of Prophet Nuh (AS) for help",
+      "arabic": "رَبِّ انصُرْنِي بِمَا كَذَّبُونِ",
+      "transliteration": null,
+      "translationUrdu": "اے میرے رب! ان کے جھٹلانے کے مقابلے میں میری مدد فرما۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "prop_ibrahim",
+      "categoryId": "prophets",
+      "titleUrdu": "حضرت ابراہیمؑ کی دعا",
+      "titleEnglish": "Dua of Prophet Ibrahim (AS)",
+      "arabic": "رَبِّ اجْعَلْ هَذَا بَلَدًا آمِنًا",
+      "transliteration": null,
+      "translationUrdu": "اے میرے رب! اس شہر کو امن والا بنا دے۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "istikhara_main",
+      "categoryId": "istikhara",
+      "titleUrdu": "استخارہ کی دعا",
+      "titleEnglish": "Dua of Istikhara",
+      "arabic": "اللَّهُمَّ إِنِّي أَسْتَخِيرُكَ بِعِلْمِكَ، وَأَسْتَقْدِرُكَ بِقُدْرَتِكَ، وَأَسْأَلُكَ مِنْ فَضْلِكَ الْعَظِيمِ، فَإِنَّكَ تَقْدِرُ وَلَا أَقْدِرُ، وَتَعْلَمُ وَلَا أَعْلَمُ، وَأَنْتَ عَلَّامُ الْغُيُوبِ...",
+      "transliteration": null,
+      "translationUrdu": "اے اللہ! میں تیرے علم کے ذریعے تجھ سے خیر طلب کرتا ہوں، تیری قدرت کے ذریعے تجھ سے طاقت مانگتا ہوں، اور تیرے عظیم فضل کا سوال کرتا ہوں۔ بے شک تو قدرت رکھتا ہے اور میں قدرت نہیں رکھتا، تو جانتا ہے اور میں نہیں جانتا، اور تو ہی تمام غیبوں کو خوب جاننے والا ہے۔",
+      "repeatCount": null,
+      "note": "نوٹ: استخارہ کی دعا کافی طویل ہے، یہاں ابتدا اور مفہوم دیا گیا ہے۔ نمازِ استخارہ کے بعد یہی مکمل دعا پڑھی جاتی ہے۔"
+    },
+    {
+      "id": "praise_hamd_mil",
+      "categoryId": "praise",
+      "titleUrdu": "حمد (آسمان و زمین بھر دینے والی)",
+      "titleEnglish": "Praise filling the heavens & earth",
+      "arabic": "اللَّهُمَّ رَبَّنَا وَلَكَ الْحَمْدُ، مِلْءَ السَّمَاوَاتِ، وَمِلْءَ الْأَرْضِ، وَمِلْءَ مَا شِئْتَ مِنْ شَيْءٍ بَعْدُ. أَهْلَ الثَّنَاءِ وَالْمَجْدِ، أَحَقُّ مَا قَالَ الْعَبْدُ، وَكُلُّنَا لَكَ عَبْدٌ. اللَّهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ، وَلَا مُعْطِيَ لِمَا مَنَعْتَ، وَلَا يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ",
+      "transliteration": null,
+      "translationUrdu": "اے اللہ! اے ہمارے رب! تمام تعریفیں تیرے ہی لیے ہیں، ایسی تعریف جو آسمانوں کو بھر دے، زمین کو بھر دے، اور اس کے بعد بھی جس چیز کو تو چاہے بھر دے۔ تو ہی تعریف اور بزرگی کا سب سے زیادہ حق دار ہے۔ بندے نے جو سب سے سچی بات کہی ہے وہ یہ ہے، اور ہم سب تیرے بندے ہیں۔ اے اللہ! جس چیز کو تو عطا کرے اسے کوئی روکنے والا نہیں، اور جس چیز کو تو روک لے اسے کوئی دینے والا نہیں۔ اور کسی صاحبِ دولت کو اس کی دولت تیرے مقابلے میں کوئی فائدہ نہیں دے سکتی۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "praise_adada",
+      "categoryId": "praise",
+      "titleUrdu": "اللہ کی بے شمار تسبیح",
+      "titleEnglish": "Glorification beyond count",
+      "arabic": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، عَدَدَ خَلْقِهِ، وَرِضَا نَفْسِهِ، وَزِنَةَ عَرْشِهِ، وَمِدَادَ كَلِمَاتِهِ",
+      "transliteration": "Subḥānallāhi wa biḥamdihī, ʿadada khalqihī, wa riḍā nafsihī, wa zinata ʿarshihī, wa midāda kalimātihī.",
+      "translationUrdu": "اللہ پاک ہے اور تمام تعریفیں اسی کے لیے ہیں، اس کی تمام مخلوق کی تعداد کے برابر، اس کی رضا کے مطابق، اس کے عرش کے وزن کے برابر، اور اس کے کلمات کے لکھنے کے لیے درکار سیاہی کے برابر۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "praise_rad",
+      "categoryId": "praise",
+      "titleUrdu": "گرج کی تسبیح (قرآن)",
+      "titleEnglish": "The thunder glorifies Him (Quran)",
+      "arabic": "وَيُسَبِّحُ الرَّعْدُ بِحَمْدِهِ وَالْمَلَائِكَةُ مِنْ خِيفَتِهِ",
+      "transliteration": "Wa yusabbiḥu ar-raʿdu biḥamdihī wal-malā'ikatu min khīfatih.",
+      "translationUrdu": "اور گرج اس کی حمد کے ساتھ اس کی تسبیح کرتی ہے، اور فرشتے بھی اس کے خوف سے (اس کی تسبیح کرتے ہیں)۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "praise_azim",
+      "categoryId": "praise",
+      "titleUrdu": "دو ہلکے مگر بہت محبوب کلمات",
+      "titleEnglish": "Two light yet beloved phrases",
+      "arabic": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، سُبْحَانَ اللَّهِ الْعَظِيمِ",
+      "transliteration": "Subḥānallāhi wa biḥamdihī, Subḥānallāhil-'Aẓīm.",
+      "translationUrdu": "اللہ پاک ہے اور تمام تعریفیں اسی کے لیے ہیں، اللہ عظمت والا ہر عیب سے پاک ہے۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "praise_best",
+      "categoryId": "praise",
+      "titleUrdu": "بہترین ذکر (چار کلمات)",
+      "titleEnglish": "The best remembrance (four phrases)",
+      "arabic": "سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَلَا إِلٰهَ إِلَّا اللَّهُ، وَاللَّهُ أَكْبَرُ",
+      "transliteration": "Subḥānallāh, wal-ḥamdu lillāh, wa lā ilāha illallāh, wallāhu akbar.",
+      "translationUrdu": "اللہ ہر عیب سے پاک ہے، تمام تعریفیں اللہ ہی کے لیے ہیں، اللہ کے سوا کوئی معبود نہیں، اور اللہ سب سے بڑا ہے۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "praise_jabarut",
+      "categoryId": "praise",
+      "titleUrdu": "عظمتِ الٰہی کی تسبیح",
+      "titleEnglish": "Glorification of Allah’s majesty",
+      "arabic": "سُبْحَانَ ذِي الْجَبَرُوتِ وَالْمَلَكُوتِ وَالْكِبْرِيَاءِ وَالْعَظَمَةِ",
+      "transliteration": "Subḥāna dhil-jabarūti wal-malakūti wal-kibriyā'i wal-'aẓamah.",
+      "translationUrdu": "وہ ذات پاک ہے جو زبردست اقتدار، کامل بادشاہت، بڑائی اور عظمت کی مالک ہے۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "praise_kathiran",
+      "categoryId": "praise",
+      "titleUrdu": "آسمان و زمین بھر جانے والی حمد",
+      "titleEnglish": "Abundant, pure & blessed praise",
+      "arabic": "الْحَمْدُ لِلَّهِ حَمْدًا كَثِيرًا طَيِّبًا مُبَارَكًا فِيهِ",
+      "transliteration": "Al-ḥamdu lillāhi ḥamdan kathīran ṭayyiban mubārakan fīh.",
+      "translationUrdu": "تمام تعریفیں اللہ ہی کے لیے ہیں، ایسی تعریف جو بہت زیادہ، پاکیزہ اور بابرکت ہو۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "praise_milas",
+      "categoryId": "praise",
+      "titleUrdu": "آسمان و زمین کے برابر تسبیح",
+      "titleEnglish": "Glorification filling the heavens & earth",
+      "arabic": "سُبْحَانَ اللَّهِ مِلْءَ السَّمَاوَاتِ وَمِلْءَ الْأَرْضِ وَمِلْءَ مَا بَيْنَهُمَا وَمِلْءَ مَا شِئْتَ مِنْ شَيْءٍ بَعْدُ",
+      "transliteration": "Subḥānallāhi mil'as-samāwāti wa mil'al-arḍi wa mil'a mā baynahumā wa mil'a mā shi'ta min shay'in baʿd.",
+      "translationUrdu": "اللہ پاک ہے، اتنی تسبیح جتنی آسمانوں کو بھر دے، جتنی زمین کو بھر دے، جتنی ان دونوں کے درمیان کو بھر دے، اور اس کے بعد جتنی تو چاہے۔",
+      "repeatCount": null,
+      "note": null
+    },
+    {
+      "id": "praise_tahlil",
+      "categoryId": "praise",
+      "titleUrdu": "سب سے افضل ذکر",
+      "titleEnglish": "The most virtuous remembrance",
+      "arabic": "لَا إِلٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+      "transliteration": "Lā ilāha illallāhu waḥdahu lā sharīka lah, lahul-mulku wa lahul-ḥamd, wa huwa 'alā kulli shay'in qadīr.",
+      "translationUrdu": "اللہ کے سوا کوئی معبود نہیں، وہ اکیلا ہے، اس کا کوئی شریک نہیں، بادشاہی اسی کی ہے، تعریف اسی کے لیے ہے، اور وہ ہر چیز پر قدرت رکھتا ہے۔",
+      "repeatCount": null,
+      "note": null
+    }
+  ]
+}
